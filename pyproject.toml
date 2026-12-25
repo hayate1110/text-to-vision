@@ -1,0 +1,17 @@
+[project]
+name = "text-to-vision"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hayate Shiroma", email = "e225719@ie.u-ryukyu.ac.jp" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+text-to-vision = "text_to_vision:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
